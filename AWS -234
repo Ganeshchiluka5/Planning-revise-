@@ -1,0 +1,238 @@
+AWS Services – Complete Updated List (240+)
+#	Service Name	Category	Purpose / Why it exists
+
+1	EC2	Compute	Virtual servers in the cloud; scalable compute for applications.
+2	Lambda	Compute	Serverless functions; run code without managing servers.
+3	ECS	Compute	Container orchestration (Docker) for applications.
+4	EKS	Compute	Managed Kubernetes clusters.
+5	Fargate	Compute	Serverless containers; no server management required.
+6	Lightsail	Compute	Simplified virtual servers for small apps and websites.
+7	Batch	Compute	Run batch computing jobs efficiently.
+8	Outposts	Compute	Run AWS services on-premises for hybrid cloud workloads.
+9	Wavelength	Compute	Ultra-low latency compute at the 5G edge.
+10	Local Zones	Compute	Low-latency compute closer to end users.
+11	Elastic Beanstalk	Compute	Platform-as-a-Service for easy application deployment.
+12	Server Migration Service	Compute	Migrate on-prem servers to AWS EC2.
+13	ThinkBox Deadline	Compute	Render farm management and compute workload orchestration.
+14	Compute Optimizer	Compute	Recommendations for EC2, Lambda, and container workloads.
+15	App Runner	Compute	Run web applications and APIs with minimal setup.
+16	Elastic Container Registry (ECR)	Compute	Store and manage Docker container images securely.
+17	S3	Storage	Scalable object storage for any amount of data.
+18	EBS	Storage	Block storage for EC2 instances.
+19	EFS	Storage	Shared file storage across multiple EC2 instances.
+20	FSx (Windows / Lustre / OpenZFS)	Storage	Managed high-performance file systems.
+21	Glacier / S3 Glacier Deep Archive	Storage	Long-term, low-cost archive storage.
+22	Storage Gateway	Storage	Hybrid storage to connect on-premises systems to AWS.
+23	Snowball	Storage / Migration	Physical data transfer appliance for moving large datasets.
+24	Snowmobile	Storage / Migration	Exabyte-scale data migration using physical transport.
+25	Snowcone	Storage / Edge	Small portable device for edge data collection and transfer.
+26	CloudFront	Storage / CDN	Global content delivery network for low-latency distribution.
+27	S3 Transfer Acceleration	Storage	Fast global uploads/downloads to S3.
+28	Elastic File Cache	Storage	High-performance caching layer for storage workloads.
+29	Backup	Storage / DR	Centralized backup management for AWS resources.
+30	DataSync	Storage / Migration	Automate transfer between on-premises and AWS storage.
+31	FSx for NetApp ONTAP	Storage	Enterprise-grade cloud file storage for critical workloads.
+32	RDS	Database	Managed relational database service.
+33	Aurora	Database	High-performance MySQL/PostgreSQL compatible DB.
+34	DynamoDB	Database	Serverless NoSQL database; highly scalable and fast.
+35	Redshift	Database / Analytics	Cloud data warehouse for analytics workloads.
+36	ElastiCache (Redis / Memcached)	Database / Caching	In-memory caching to accelerate application performance.
+37	Neptune	Database	Fully managed graph database for relationships.
+38	DocumentDB	Database	MongoDB-compatible managed document database.
+39	QLDB	Database / Blockchain	Immutable ledger database for audit and compliance.
+40	Timestream	Database / Analytics	Time-series database for IoT and metrics.
+41	Keyspaces	Database	Managed Apache Cassandra-compatible database.
+42	MemoryDB for Redis	Database / Caching	Durable in-memory database for Redis workloads.
+43	RDS Proxy	Database	Manage RDS connections efficiently; improve scalability.
+44	Aurora Serverless	Database	Auto-scaling relational database.
+45	VPC	Networking	Isolated virtual network for AWS resources.
+46	Route 53	Networking	DNS management and global routing.
+47	API Gateway	Networking / Application Integration	Build and manage APIs securely at scale.
+48	Direct Connect	Networking	Dedicated private network connection to AWS.
+49	Transit Gateway	Networking	Connect multiple VPCs and on-prem networks.
+50	Global Accelerator	Networking	Improve availability and performance of applications globally.
+51	VPN	Networking	Securely connect on-premises networks to AWS.
+52	Elastic IP	Networking	Static public IP address for EC2 instances.
+53	PrivateLink	Networking	Private connectivity to AWS services without public internet.
+54	App Mesh	Networking	Service mesh to manage microservices communication securely.
+55	Network Firewall	Networking	Protect VPCs with customizable firewall rules.
+56	Route 53 Resolver	Networking	Hybrid DNS resolution between on-prem and AWS.
+57	IAM	Security	Manage users, groups, roles, and permissions.
+58	KMS	Security	Manage encryption keys for data protection.
+59	Secrets Manager	Security	Secure storage of passwords, API keys, and secrets.
+60	Cognito	Security / Identity	User authentication, authorization, and identity management.
+61	GuardDuty	Security	Intelligent threat detection for AWS accounts and workloads.
+62	Macie	Security / Compliance	Discover, classify, and protect sensitive data in S3.
+63	Artifact	Security / Compliance	Access AWS compliance and audit reports.
+64	Certificate Manager (ACM)	Security	Provision and manage SSL/TLS certificates.
+65	WAF	Security	Web application firewall to protect web apps from attacks.
+66	Shield	Security	DDoS protection for applications.
+67	Security Hub	Security / Monitoring	Centralized security posture and compliance management.
+68	Inspector	Security	Automated security assessment for EC2 workloads.
+69	CloudHSM	Security	Hardware-based key storage for cryptographic operations.
+70	Access Analyzer	Security	Analyze resource policies for unintended access.
+71	CloudWatch	Monitoring / Observability	Monitor, log, and gain insights into AWS resources.
+72	CloudTrail	Security / Auditing	Track AWS API calls for governance and compliance.
+73	X-Ray	Monitoring / Observability	Trace and analyze distributed applications.
+74	CodeCommit	Developer Tools	Managed Git repositories.
+75	CodePipeline	CI/CD / DevOps	Automate software release pipelines.
+76	CodeBuild	CI/CD / DevOps	Build and test applications in the cloud.
+77	CodeDeploy	CI/CD / DevOps	Deploy applications to EC2, Lambda, or on-prem.
+78	Cloud9	Developer Tools	Cloud IDE for development.
+79	CodeGuru	Developer Tools / AI	Code quality and performance recommendations.
+80	CloudFormation	Infrastructure as Code	Automate resource provisioning via templates.
+81	Systems Manager	DevOps / Operations	Centralized management of AWS and on-prem resources.
+82	OpsWorks	DevOps / Configuration	Manage Chef/Puppet automation.
+83	Trusted Advisor	Governance / DevOps	Recommendations for cost, performance, and security.
+84	Service Catalog	Governance / DevOps	Curate and provision approved AWS resources.
+85	Well-Architected Tool	Governance / DevOps	Evaluate workloads against AWS best practices.
+86	Control Tower	Governance / Multi-account	Automate multi-account setup and governance.
+87	Organizations	Governance / Multi-account	Centrally manage multiple AWS accounts.
+88	License Manager	Governance / Cost Optimization	Manage software licenses across AWS and on-premises.
+89	Athena	Analytics	Query S3 data with standard SQL without ETL.
+90	EMR	Analytics / Big Data	Managed Hadoop/Spark clusters for processing large datasets.
+91	Kinesis Data Streams	Analytics / Streaming	Real-time streaming data ingestion.
+92	Kinesis Data Firehose	Analytics / Streaming	Stream data to S3, Redshift, or Elasticsearch.
+93	Kinesis Data Analytics	Analytics / Streaming	Real-time analytics on streaming data.
+94	QuickSight	Analytics / BI	Create dashboards and visualize business data.
+95	Glue	Analytics / ETL	Extract, transform, and load data for analytics.
+96	Data Pipeline	Analytics / Workflow	Automate data movement and transformation.
+97	Lake Formation	Analytics / Data Lake	Build and secure centralized data lakes.
+98	MSK (Managed Streaming Kafka)	Analytics / Messaging	Fully managed Apache Kafka service.
+99	Redshift Spectrum	Analytics	Query data directly in S3 from Redshift.
+100	OpenSearch Service	Analytics / Search	Search and analytics engine (formerly Elasticsearch).
+
+101	SageMaker	AI/ML	Build, train, and deploy machine learning models.
+102	SageMaker Studio	AI/ML	Integrated IDE for ML workflows.
+103	SageMaker Ground Truth	AI/ML	Build and label training datasets for ML.
+104	SageMaker Feature Store	AI/ML	Store and retrieve ML features for models.
+105	SageMaker Model Monitor	AI/ML	Monitor deployed ML models for drift and accuracy.
+106	Comprehend	AI/ML	NLP service for text analysis.
+107	Rekognition	AI/ML	Image and video analysis.
+108	Textract	AI/ML	Extract text/data from scanned documents.
+109	Lex	AI/ML	Build conversational chatbots and voice interfaces.
+110	Polly	AI/ML	Convert text to natural-sounding speech.
+111	Forecast	AI/ML	Time-series forecasting.
+112	Personalize	AI/ML	Recommendation engine for personalized experiences.
+113	Translate	AI/ML	Language translation.
+114	Kendra	AI/ML / Search	Enterprise search across structured/unstructured data.
+115	DeepLens	AI/ML / Edge	Deep learning-enabled camera for computer vision at edge.
+116	DeepRacer	AI/ML / Reinforcement Learning	Reinforcement learning autonomous racing platform.
+117	DevOps Guru	DevOps / AI	ML-powered operational insights to improve application health.
+118	AppFlow	Application Integration	Integrate SaaS applications with AWS without code.
+119	Panorama	AI/ML / Edge	Computer vision at the edge.
+120	CloudShell	Developer Tools	Browser-based shell with AWS CLI pre-installed.
+121	IoT Core	IoT	Connect and manage IoT devices securely.
+122	IoT Greengrass	IoT	Run local compute, messaging, and ML inference on edge devices.
+123	IoT Device Management	IoT	Manage, monitor, and organize IoT devices at scale.
+124	IoT Analytics	IoT / Analytics	Analyze IoT device data at scale.
+125	IoT Events	IoT	Detect and respond to IoT events.
+126	IoT SiteWise	IoT / Industrial	Collect and organize industrial equipment data for analytics.
+127	IoT Things Graph	IoT	Build IoT applications using visual workflows.
+128	RoboMaker	Robotics	Develop, simulate, and deploy robotic applications.
+129	Sumerian	AR/VR	Build AR/VR/3D applications.
+130	Braket	Quantum Computing	Build, test, and run quantum algorithms.
+131	Managed Blockchain	Blockchain	Create and manage scalable blockchain networks.
+132	Ground Station	Satellite	Control satellites and ingest satellite data.
+133	GameLift	Gaming	Deploy, operate, and scale game servers.
+134	Lumberyard	Gaming / Dev Tool	Free cross-platform 3D game engine.
+135	Chime SDK	Communication	Add real-time voice, video, messaging to apps.
+136	Connect	Customer Engagement	Cloud contact center for customer interactions.
+137	Pinpoint	Customer Engagement / Marketing	Multi-channel messaging and marketing campaigns.
+138	SES	Customer Engagement / Email	Send and receive email at scale.
+139	SNS	Messaging / Notifications	Pub/Sub messaging for decoupled systems.
+140	SQS	Messaging / Queue	Queue-based messaging to decouple microservices.
+141	EventBridge	Event Bus / Application Integration	Event-driven architecture and SaaS integration.
+142	Step Functions	Workflow / Application Integration	Orchestrate serverless workflows and microservices.
+143	SWF	Workflow / Application Integration	Automate distributed application workflows.
+144	AppConfig	DevOps / Feature Management	Manage feature flags and application configurations.
+145	CloudWatch Synthetics	Monitoring	Monitor application endpoints using synthetic transactions.
+146	Application Insights	Monitoring	Detect and monitor application issues automatically.
+147	Fault Injection Simulator	DevOps / Testing	Run controlled chaos experiments to improve resilience.
+148	Managed Services	Managed Services	Operate AWS infrastructure and applications for customers.
+149	Proton	DevOps / Deployment	Automate infrastructure provisioning and application deployment.
+150	CodeCatalyst	DevOps / Developer Tools	Unified cloud-based DevOps service for software delivery.
+151	DMS (Database Migration Service)	Migration / Database	Migrate databases to AWS with minimal downtime.
+152	CloudEndure Migration	Migration / Disaster Recovery	Continuous replication for fast migration to AWS.
+153	CloudEndure Disaster Recovery	Disaster Recovery	Minimize downtime for critical workloads.
+154	Migration Hub	Migration	Track and manage migration projects in AWS.
+155	Application Discovery Service	Migration / Hybrid	Identify on-prem applications before migration.
+156	Transfer Family	Migration / File Transfer	Managed SFTP, FTPS, and FTP file transfers.
+157	Snow Family (Snowball / Snowcone / Snowmobile)	Migration / Storage	Large-scale physical data transfer to AWS.
+158	DataSync	Storage / Migration	Automate transfer between on-premises and AWS storage.
+159	Backup	Storage / DR	Centralized backup management for AWS resources.
+160	Storage Gateway	Storage	Hybrid storage to connect on-premises systems to AWS.
+161	CloudFront	Storage / CDN	Global content delivery network for low-latency distribution.
+162	S3 Transfer Acceleration	Storage	Fast global uploads/downloads to S3.
+163	Elastic File Cache	Storage	High-performance caching layer for storage workloads.
+164	FSx (Windows / Lustre / OpenZFS)	Storage	Managed high-performance file systems.
+165	FSx for NetApp ONTAP	Storage	Enterprise-grade cloud file storage for critical workloads.
+166	Glacier / S3 Glacier Deep Archive	Storage	Long-term, low-cost archive storage.
+167	Cost Explorer	Cost Management / Finance	Visualize, analyze, and manage AWS costs.
+168	Budgets	Cost Management / Finance	Set custom cost and usage budgets.
+169	Pricing Calculator	Cost Management	Estimate AWS service costs.
+170	Savings Plans	Cost Optimization	Reduce costs by committing to consistent usage.
+171	Trusted Advisor	Governance / Cost Optimization	Recommendations for cost, performance, security, and fault tolerance.
+172	License Manager	Governance / Cost Optimization	Manage software licenses across AWS and on-premises.
+173	Control Tower	Governance / Multi-account	Automate multi-account setup and governance.
+174	Organizations	Governance / Multi-account	Centrally manage multiple AWS accounts.
+175	CloudTrail	Security / Auditing	Track AWS API calls for governance and compliance.
+176	IAM	Security	Manage users, groups, roles, and permissions.
+177	KMS	Security	Manage encryption keys for data protection.
+178	Secrets Manager	Security	Secure storage of passwords, API keys, and secrets.
+179	GuardDuty	Security	Intelligent threat detection for AWS accounts and workloads.
+180	Macie	Security / Compliance	Discover, classify, and protect sensitive data in S3.
+181	Security Hub	Security / Monitoring	Centralized security posture and compliance management.
+182	Inspector	Security	Automated security assessment for EC2 workloads.
+183	WAF	Security	Web application firewall to protect web apps from attacks.
+184	Shield	Security	DDoS protection for applications.
+185	CloudHSM	Security	Hardware-based key storage for cryptographic operations.
+186	Access Analyzer	Security	Analyze resource policies for unintended access.
+187	Certificate Manager (ACM)	Security	Provision and manage SSL/TLS certificates.
+188	AppFlow	Application Integration	Managed SaaS-to-AWS integration service.
+189	EventBridge	Event Bus / Application Integration	Event-driven architecture and SaaS integration.
+190	Step Functions	Workflow / Application Integration	Orchestrate serverless workflows and microservices.
+191	SWF	Workflow / Application Integration	Automate distributed application workflows.
+192	AppConfig	DevOps / Feature Management	Manage feature flags and application configurations.
+193	CloudWatch Synthetics	Monitoring	Monitor application endpoints using synthetic transactions.
+194	Application Insights	Monitoring	Detect and monitor application issues automatically.
+195	Fault Injection Simulator	DevOps / Testing	Run controlled chaos experiments to improve resilience.
+196	Managed Services	Managed Services	Operate AWS infrastructure and applications for customers.
+197	Proton	DevOps / Deployment	Automate infrastructure provisioning and application deployment.
+198	CodeCatalyst	DevOps / Developer Tools	Unified cloud-based DevOps service for software delivery.
+199	DevOps Guru	DevOps / AI	ML-powered operational insights to improve application health.
+200	Panorama	AI/ML / Edge	Computer vision at the edge for on-premises applications.
+201	HealthLake	Healthcare / Data	Store, transform, query, and analyze health data in FHIR format.
+202	Mainframe Modernization	Migration / Legacy	Migrate, modernize, and run mainframe workloads on AWS.
+203	Verified Access	Security / Zero Trust	Provide secure zero-trust access to applications.
+204	CloudShell	Developer Tools	Browser-based shell with AWS CLI pre-installed.
+205	DevOps Guru	DevOps / ML	Automatically detect anomalies and operational issues.
+206	Panorama Appliance	AI/ML / Edge	Run computer vision models on edge devices.
+207	SageMaker Canvas	AI/ML / No-Code	Build ML models without writing code.
+208	CodeWhisperer	Developer Tools / AI	AI-powered code recommendations.
+209	SageMaker JumpStart	AI/ML	Prebuilt ML solutions and models to accelerate development.
+210	Lookout for Equipment	AI/ML / Industrial	Predictive maintenance using ML for industrial equipment.
+211	Lookout for Vision	AI/ML / Industrial	Detect defects or anomalies in images using ML.
+212	Lookout for Metrics	AI/ML	Detect anomalies in business and operational metrics.
+213	SageMaker Autopilot	AI/ML	Automatically build and train ML models.
+214	HealthLake Imaging	Healthcare	Store and analyze medical imaging data.
+215	AWS IoT FleetWise	IoT / Automotive	Collect and analyze vehicle data at scale.
+216	AWS Proton	DevOps / Deployment	Manage and deploy containerized and serverless applications.
+217	AWS SimSpace Weaver	Simulation	Build and run large-scale spatial simulations.
+218	Amazon Monitron	AI/ML / Industrial	Predictive maintenance sensor-based system.
+219	Amazon Lookout for Equipment	Industrial / AI	Predict machine failures using ML.
+220	Amazon Lookout for Vision	Industrial / AI	Detect visual defects using ML.
+221	AWS Glue DataBrew	Analytics / ETL	Visual data preparation without coding.
+222	AWS Private 5G	Networking / 5G	Deploy private 5G networks easily.
+223	AWS IoT TwinMaker	IoT / Digital Twins	Build digital twins for physical systems.
+224	AWS Panorama Appliance	AI/ML / Edge	Run computer vision models locally on edge devices.
+225	Amazon CodeWhisperer	Developer Tools / AI	AI-assisted code generation and recommendations.
+226	Amazon DevOps Guru	DevOps / AI	Operational insights and anomaly detection for apps.
+227	AWS Mainframe Modernization	Migration	Modernize and migrate mainframe workloads to AWS.
+228	Amazon Verified Access	Security / Zero Trust	Secure zero-trust access to applications.
+229	Amazon HealthLake Imaging	Healthcare	Store, query, and analyze medical imaging data.
+230	AWS Lookout for Metrics	AI/ML / Analytics	Detect anomalies in business metrics.
+231	AWS SimSpace Weaver	Simulation	Run large-scale simulations for virtual environments.
+232	AWS IoT FleetWise	IoT / Automotive	Analyze vehicle data in real-time.
+233	AWS Glue DataBrew	Analytics / ETL	Prepare data visually without coding.
+234	Private 5G	Networking / 5G	Deploy private 5G networks at scale.
